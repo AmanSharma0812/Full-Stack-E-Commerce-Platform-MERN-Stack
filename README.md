@@ -1,2 +1,39 @@
-# Full-Stack-E-Commerce-Platform-MERN-Stack
-Developed a scalable e-commerce application using MongoDB, Express.js, React.js, and Node.js. Implemented secure JWT-based authentication and role-based authorization. Integrated Razorpay payment gateway and Cloudinary for image management. Designed RESTful APIs for product, user, and order management.
+# Full Stack E-Commerce Platform
+
+MERN Stack E-Commerce Application with React, Node.js, Express, and MongoDB.
+
+## Features
+- User registration and JWT authentication
+- Product catalog with search and filtering
+- Shopping cart
+- Order management
+- Admin dashboard
+- Payment integration (Razorpay/Stripe ready)
+
+## Setup
+
+### Backend
+```bash
+cd backend
+cp .env.example .env
+npm install
+npm run dev
+```
+
+### Frontend
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+## Tech Stack
+- Frontend: React, Redux Toolkit, Tailwind CSS
+- Backend: Node.js, Express, MongoDB
+- Auth: JWT, bcrypt
+- Payments: Razorpay
+
+## Deployment
+- Frontend: Vercel
+- Backend: Render/Railway
+- Database: MongoDB Atlas
